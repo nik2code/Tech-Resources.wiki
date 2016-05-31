@@ -10,5 +10,6 @@ http://www.hanselman.com/blog/ASPNETInterviewQuestions.aspx
 * What is the OO relationship between an ASPX page and its CS/VB code behind file in ASP.NET 1.1? in 2.0?
 * What happens from the point an HTTP request is received on a TCP/IP port up until the Page fires the On_Load event?
 * How does IIS communicate at runtime with ASP.NET?  Where is ASP.NET at runtime in IIS5? IIS6?
+            http://www.codeproject.com/Questions/547217/HowplusdoesplusIISpluscommunicateplusatplusruntime
 * What is an assembly binding redirect? Where are the places an administrator or developer can affect how assembly binding policy is applied?
 * Compare and contrast LoadLibrary(), CoCreateInstance(), CreateObject() and Assembly.Load().
