@@ -1,0 +1,1 @@
+[JavaScript RegExp Reference](http://www.w3schools.com/jsref/jsref_obj_regexp.asp)
