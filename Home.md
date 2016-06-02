@@ -13,3 +13,10 @@ http://www.hanselman.com/blog/ASPNETInterviewQuestions.aspx
             http://www.codeproject.com/Questions/547217/HowplusdoesplusIISpluscommunicateplusatplusruntime
 * What is an assembly binding redirect? Where are the places an administrator or developer can affect how assembly binding policy is applied?
 * Compare and contrast LoadLibrary(), CoCreateInstance(), CreateObject() and Assembly.Load().
+
+
+***
+
+### JavaScript Regular Expression
+
+**[JavaScript RegExp Reference w3school ](http://www.w3schools.com/jsref/jsref_obj_regexp.asp)**
