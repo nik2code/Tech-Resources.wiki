@@ -20,3 +20,5 @@ http://www.hanselman.com/blog/ASPNETInterviewQuestions.aspx
 ### JavaScript Regular Expression
 
 **[JavaScript RegExp Reference w3school ](http://www.w3schools.com/jsref/jsref_obj_regexp.asp)**
+
+[The Complete Guide to UML Diagram Types with Examples](http://creately.com/blog/diagrams/uml-diagram-types-examples/#.V1awhW18XSY.twitter)
