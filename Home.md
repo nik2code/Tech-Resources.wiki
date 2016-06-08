@@ -18,7 +18,6 @@ http://www.hanselman.com/blog/ASPNETInterviewQuestions.aspx
 ***
 
 ### JavaScript Regular Expression
-
 **[JavaScript Regular Expressions](http://www.w3schools.com/js/js_regexp.asp)**
 **[JavaScript RegExp Reference w3school ](http://www.w3schools.com/jsref/jsref_obj_regexp.asp)**
 
