@@ -1,4 +1,10 @@
-ASP.NET Interview Question By "SCOTT HANSELMAN" http://www.hanselman.com/blog/ASPNETInterviewQuestions.aspx
+### Microsoft Certification Syllabus
+
+**[Programming in C# : Exam 70-483](https://www.microsoft.com/en-in/learning/exam-70-483.aspx)**
+
+***
+
+### ASP.NET Interview Question By "SCOTT HANSELMAN" http://www.hanselman.com/blog/ASPNETInterviewQuestions.aspx
 
 From constructor to destructor (taking into consideration Dispose() and the concept of non-deterministic finalization), what the are events fired as part of the ASP.NET System.Web.UI.Page lifecycle. Why are they important? * What interesting things can you do at each?
 What are ASHX files? What are HttpHandlers? Where can they be configured?
