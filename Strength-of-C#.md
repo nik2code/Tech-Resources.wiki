@@ -1,0 +1,1 @@
+**Generics** is a technique that enriches your programs in the following ways: It helps you to maximize code reuse, type safety, and performance. You can create generic collection classes. The .NET Framework class library contains several new generic collection classes in the System.Collections.Generic namespace.
