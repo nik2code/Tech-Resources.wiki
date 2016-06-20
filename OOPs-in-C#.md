@@ -1,5 +1,6 @@
 
 **[Encapsulation](https://en.wikipedia.org/wiki/Encapsulation_(computer_programming))**
+https://en.wikipedia.org/wiki/Object-oriented_programming
 
 In programming languages, encapsulation is used to refer to one of two related but distinct notions, and sometimes to the combination thereof:
 * A language mechanism for restricting direct access to some of the object's components.
