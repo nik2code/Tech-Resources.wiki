@@ -11,3 +11,6 @@
 
 ### Software Engineering
 **[The Complete Guide to UML Diagram Types with Examples](http://creately.com/blog/diagrams/uml-diagram-types-examples/#.V1awhW18XSY.twitter)**
+
+### Software Design Pattern
+**[Software design pattern](https://en.wikipedia.org/wiki/Software_design_pattern)**
