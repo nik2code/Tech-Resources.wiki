@@ -14,3 +14,4 @@
 
 ### Software Design Pattern
 **[Software design pattern](https://en.wikipedia.org/wiki/Software_design_pattern)**
+[Tutorial: Common Design Patterns in C# 4.0](https://csharpdesignpatterns.codeplex.com/)
